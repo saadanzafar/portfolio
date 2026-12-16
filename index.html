@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saadan | Portfolio</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  nav { position:sticky; top:0; background:rgba(15,23,42,.95); padding:14px 5%; display:flex; flex-wrap:wrap; gap:18px; justify-content:center; border-bottom:1px solid #334155; }
+  nav a { color:var(--muted); text-decoration:none; font-size:.95rem; }
+  nav a:hover { color:var(--accent); }
+  header { text-align:center; padding:80px 5% 50px; }
+  header h1 { font-size:2.6rem; }
+  header p { color:var(--muted); margin-top:8px; }
+  section { max-width:900px; margin:0 auto; padding:40px 5%; }
+  h2 { color:var(--accent); margin-bottom:16px; font-size:1.6rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--card); padding:18px; border-radius:10px; }
+  .card h3 { margin-bottom:6px; font-size:1.05rem; }
+  .card p, li { color:var(--muted); font-size:.95rem; }
+  ul { padding-left:20px; }
+  .tags span { display:inline-block; background:var(--card); border:1px solid #334155; padding:4px 12px; border-radius:20px; margin:4px 4px 4px 0; font-size:.9rem; }
+  a.link { color:var(--accent); }
+  footer { text-align:center; padding:30px; color:var(--muted); font-size:.85rem; }
+  @media (max-width:600px) { header h1 { font-size:2rem; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+  <a href="#projects">Projects</a><a href="#workshops">Workshops</a><a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>M. Saadan Zafar</h1>
+  <p>Electrical Engineering Student at Institute of Space Technology</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I'm a 1st semester Electrical Engineering student at IST, Islamabad. I enjoy working on small electronics projects and exploring ways to improve their efficiency and performance.</p>
+</section>
+
+<section id="education">
+  <h2>Educational Background</h2>
+  <div class="grid">
+    <div class="card"><h3>BS Electrical Engineering</h3><p>Institute of Space Technology, Islamabad<br>2026 to present</p></div>
+    <div class="card"><h3>ICS</h3><p>Punjab College<br>2025, Grade-A</p></div>
+    <div class="card"><h3>Matric</h3><p>OPF Boys College<br>2023, Grade-A1</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills and Interests</h2>
+  <div class="tags">
+    <span>HTML</span><span>CSS</span><span>Git &amp; GitHub</span><span>MS Office</span>
+    <span>C++ / Python</span><span>PCB / Circuit design</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects and Achievements</h2>
+  <div class="grid">
+    <div class="card"><h3>This Portfolio Website</h3><p>Built with HTML and CSS and hosted on GitHub Pages for the Applications of ICT course.</p></div>
+    <div class="card"><h3>ClickUp Lab Maintenance Plan</h3><p>Group project: planned a first-month maintenance schedule for a 50-computer lab.</p></div>
+  </div>
+</section>
+
+<section id="workshops">
+  <h2>Workshops Attended</h2>
+  <ul>
+    <li>Arduino UNO Workshop, IEEE, Oct, 2026</li>
+    <li>English Speechs, IST Debating Society, Nov, 2026</li>
+    <li>Youth Parliament, CYE 26, 2 Dec, 2026</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>My Email: <a class="link" href="mailto:saadanzafar1@gmail.com">Email</a></p>
+  <p>GitHub Account: <a class="link" href="https://github.com/saadanzafar">GitHub</a></p>
+  <p>LinkedIn Account: <a class="link" href="https://www.linkedin.com/in/saadan-zafar-201937445/">LinkedIn</a></p>
+</section>
+
+<footer>&copy; 2026 Saadan</footer>
+</body>
+</html>
